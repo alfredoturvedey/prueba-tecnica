@@ -1,0 +1,13 @@
+# Ignore node_modules for the backend Nest project
+backend-nest/node_modules/
+
+# Ignore Python virtual environment for payment processor
+payment-processor/venv/
+
+# Common Python artifacts
+payment-processor/__pycache__/
+payment-processor/*.py[cod]
+
+# Common OS/editor files
+.DS_Store
+Thumbs.db
